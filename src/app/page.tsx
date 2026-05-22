@@ -110,6 +110,7 @@ export default function LandingPage() {
 
   <div id="process" data-section="process">
       <FeatureCardNine
+      animationType="blur-reveal"
       textboxLayout="default"
       useInvertedBackground={true}
       features={[

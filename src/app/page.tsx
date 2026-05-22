@@ -150,6 +150,7 @@ export default function LandingPage() {
         title="Send Us a Message"
         description="We are available to answer your questions and provide quotes."
         background={{ variant: "plain" }}
+        useInvertedBackground={false}
       />
   </div>
 

@@ -10,6 +10,8 @@ import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSp
 import MetricCardSeven from '@/components/sections/metrics/MetricCardSeven';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
+import ContactCenter from '@/components/sections/contact/ContactCenter';
+import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 
 export default function LandingPage() {
   return (
@@ -142,40 +144,23 @@ export default function LandingPage() {
     />
   </div>
 
-  <div id="cta" data-section="cta">
-      <ContactSplit
-      tag="Quote Request"
-      useInvertedBackground={true}
-      background={{ variant: "sparkles-gradient" }}
-      title="Need a Reliable Plumber in Auckland?"
-      description="Get fast, professional plumbing and gas services from a trusted local expert."
-      buttonText="Request a Quote"
-      mediaAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/photorealistic-wooden-house-with-timber-structure_23-2151302672.jpg"
-    />
-  </div>
-
   <div id="contact" data-section="contact">
-      <ContactSplit
-      tag="Get in Touch"
-      useInvertedBackground={false}
-      background={{ variant: "plain" }}
-      title="Get in Touch"
-      description="Call us today at 021 217 5788 or send a message below for a free, no-obligation quote."
-      imageSrc="http://img.b2bpic.net/free-photo/contemporary-house-architecture_23-2151050996.jpg"
-      mediaAnimation="slide-up"
-    />
+      <ContactCenter
+        tag="Get in Touch"
+        title="Send Us a Message"
+        description="We are available to answer your questions and provide quotes."
+        background={{ variant: "plain" }}
+      />
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterBase
-      columns={[
-        { title: "Services", items: [{ label: "Plumbing", href: "#services" }, { label: "Gasfitting", href: "#services" }, { label: "Drainage", href: "#services" }] },
-        { title: "Company", items: [{ label: "About Us", href: "#about" }, { label: "Contact", href: "#contact" }] },
-      ]}
-      logoText="Grover Plumbing and Gas Limited"
-      copyrightText="© 2025 Grover Plumbing and Gas Limited. All rights reserved."
-    />
+      <FooterLogoEmphasis
+        logoText="Grover Plumbing and Gas Limited"
+        columns={[
+          { items: [{ label: "Plumbing", href: "#services" }, { label: "Gasfitting", href: "#services" }, { label: "Drainage", href: "#services" }] },
+          { items: [{ label: "About", href: "#about" }, { label: "Contact", href: "#contact" }] }
+        ]}
+      />
   </div>
       </ReactLenis>
     </ThemeProvider>

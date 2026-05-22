@@ -67,7 +67,7 @@ export default function LandingPage() {
           href: "tel:0212175788",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/man-cleaning-kitchen-rack-with-pull-out-faucet-sprayer-rinsing-drainer_169016-69667.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-cleaning-kitchen-rack-with-pull-out-faucet-sprayer-rinsing-drainer_169016-69667.jpg?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -127,12 +127,12 @@ export default function LandingPage() {
           title: "Plumbing",
           description: "Expert maintenance, repair, and installation for all residential needs.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/plumbing-repair-service_181624-27146.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/plumbing-repair-service_181624-27146.jpg?_wi=1",
           },
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721566.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/man-cleaning-kitchen-rack-with-pull-out-faucet-sprayer-rinsing-drainer_169016-69667.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-cleaning-kitchen-rack-with-pull-out-faucet-sprayer-rinsing-drainer_169016-69667.jpg?_wi=2",
           imageAlt: "plumbing repair services modern house",
         },
         {
@@ -144,7 +144,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/high-angle-woman-working-as-plumber_23-2150746388.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-adult-builder-man-uniform-looks-points-camera-olive-green_141793-69352.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-adult-builder-man-uniform-looks-points-camera-olive-green_141793-69352.jpg?_wi=1",
           imageAlt: "plumbing repair services modern house",
         },
         {
@@ -156,7 +156,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/plumber-assembling-pipe_1098-17772.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-pointing-with-finger_1262-3108.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-pointing-with-finger_1262-3108.jpg?_wi=1",
           imageAlt: "plumbing repair services modern house",
         },
         {
@@ -168,7 +168,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/man-installs-heating-system-house-checks-pipes-with-wrench_169016-55595.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/contemporary-house-architecture_23-2151050996.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/contemporary-house-architecture_23-2151050996.jpg?_wi=1",
           imageAlt: "plumbing repair services modern house",
         },
         {
@@ -190,9 +190,9 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990735.jpg",
           },
           phoneTwo: {
-            imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990698.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990698.jpg?_wi=1",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/technician-checking-heating-system-boiler-room_169016-55519.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technician-checking-heating-system-boiler-room_169016-55519.jpg?_wi=1",
           imageAlt: "plumbing repair services modern house",
         },
       ]}
@@ -263,12 +263,12 @@ export default function LandingPage() {
           title: "Contact Us",
           description: "Give us a call or send a request online anytime.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990698.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990698.jpg?_wi=2",
           },
           phoneTwo: {
-            imageSrc: "http://img.b2bpic.net/free-photo/technician-checking-heating-system-boiler-room_169016-55519.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/technician-checking-heating-system-boiler-room_169016-55519.jpg?_wi=2",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/man-cleaning-kitchen-rack-with-pull-out-faucet-sprayer-rinsing-drainer_169016-69667.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-cleaning-kitchen-rack-with-pull-out-faucet-sprayer-rinsing-drainer_169016-69667.jpg?_wi=3",
           imageAlt: "plumbing repair services modern house",
         },
         {
@@ -280,7 +280,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/plumbing-professional-doing-his-job_23-2150721533.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-adult-builder-man-uniform-looks-points-camera-olive-green_141793-69352.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-adult-builder-man-uniform-looks-points-camera-olive-green_141793-69352.jpg?_wi=2",
           imageAlt: "plumbing repair services modern house",
         },
         {
@@ -292,7 +292,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990697.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/plumbing-repair-service_181624-27146.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/plumbing-repair-service_181624-27146.jpg?_wi=2",
           imageAlt: "plumbing repair services modern house",
         },
       ]}
@@ -314,7 +314,7 @@ export default function LandingPage() {
           handle: "Flatbush Resident",
           testimonial: "Excellent service and very clear communication. Fixed our leak fast.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-pointing-with-finger_1262-3108.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-pointing-with-finger_1262-3108.jpg?_wi=2",
         },
         {
           id: "2",
@@ -377,7 +377,7 @@ export default function LandingPage() {
       }}
       title="Get in Touch"
       description="Call us today at 021 217 5788 or send a message below for a free, no-obligation quote."
-      imageSrc="http://img.b2bpic.net/free-photo/contemporary-house-architecture_23-2151050996.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/contemporary-house-architecture_23-2151050996.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
